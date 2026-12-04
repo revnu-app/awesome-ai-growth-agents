@@ -95,6 +95,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [Markifact MCP](https://github.com/markifact/markifact-mcp) - MCP server for Google Ads, Meta Ads, GA4, TikTok Ads and LinkedIn Ads, with human approval on every write.
 - [mcp-gsc](https://github.com/AminForou/mcp-gsc) - MCP server for Google Search Console data.
 - [Meta Ads MCP](https://github.com/pipeboard-co/meta-ads-mcp) - MCP server for Meta Ads (Facebook and Instagram), with a hosted option.
+- [MimikFlow MCP](https://mimikflow.com/features/mcp) - Remote MCP server for MimikFlow: run LinkedIn prospecting campaigns, approve drafts, reply to prospects, see meetings.
 - [PostHog MCP](https://posthog.com/docs/model-context-protocol) - Hosted MCP server for using PostHog from AI agents.
 - [Revnu MCP](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - Remote MCP server for Revnu: review and approve work, hand over jobs and read results by channel.
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Salesforce's MCP server for working with Salesforce orgs.
