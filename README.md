@@ -69,6 +69,7 @@ General agent and automation platforms founders use to build their own AI agent 
 - [Lindy](https://www.lindy.ai) - AI assistant that connects to work tools and runs tasks for a team.
 - [Make](https://www.make.com) - Visual platform for building AI and agentic workflows.
 - [n8n](https://n8n.io) - Workflow automation platform with AI features, self-hosted or cloud.
+- [Orkas](https://orkas.ai/) - Desktop workspace for coordinating AI agents on research, campaign briefs and content drafts.
 - [Zapier Agents](https://zapier.com/agents) - AI agents that work across 8,000+ apps connected through Zapier.
 
 ## Open-source agents and GEO tools
