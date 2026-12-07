@@ -88,6 +88,7 @@ Open-source agents, AI visibility and GEO trackers, and self-hostable tools for 
 
 Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, analytics and payments.
 
+- [Argorant MCP](https://github.com/argorant/argorant-mcp) - Remote MCP server for B2B contact search, work emails, outreach campaigns and replies.
 - [Attio MCP](https://docs.attio.com/mcp/overview) - Attio's hosted MCP server for working with CRM records from AI tools.
 - [Google Ads MCP Server](https://github.com/googleads/google-ads-mcp) - MCP server for the Google Ads API.
 - [Google Analytics MCP Server](https://github.com/googleanalytics/google-analytics-mcp) - Experimental local MCP server for Google Analytics APIs.
