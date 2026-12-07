@@ -124,6 +124,7 @@ Definitions and background on AI growth agents, GEO and AEO.
 - [AI Growth Agents: What They Do and How They Get You Customers](https://revnu.com/blog/ai-growth-agents?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - What an AI growth agent is and how it differs from a chatbot.
 - [Building Effective AI Agents](https://www.anthropic.com/engineering/building-effective-agents) - Anthropic's guide to building AI agents and the patterns that work in practice.
 - [Generative engine optimization](https://en.wikipedia.org/wiki/Generative_engine_optimization) - Wikipedia article on GEO, also called answer engine optimization (AEO).
+- [GEO vs SEO vs AEO](https://octocheck.ai/learn/geo-vs-seo-vs-aeo/) - OctoCheck guide to where GEO and AEO overlap with SEO and where AI answer engines differ.
 - [GEO: Generative Engine Optimization](https://arxiv.org/abs/2311.09735) - The 2023 research paper by Aggarwal et al. that introduced the term GEO.
 - [How to Get Your Startup Recommended by ChatGPT and Other AI](https://revnu.com/blog/how-to-get-recommended-by-chatgpt?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - How generative engine optimization works and how products get cited.
 - [The /llms.txt file](https://llmstxt.org) - Proposal for a file that helps AI agents use a website.
