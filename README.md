@@ -11,36 +11,17 @@
   <img src="assets/social-preview.png" width="960" alt="Awesome AI Growth Agents. A list by Revnu covering marketing, sales, SEO, GEO, MCP servers and agent skills.">
 </p>
 
-A list of AI growth agents and tools for customer acquisition. Find AI marketing agents, AI SDRs, cold email tools, SEO and GEO tools, MCP servers for GTM, and agent skills for marketing and sales.
+A founder’s field guide to AI growth agents. [Try three growth tasks](founder-workflows.md) using fictional data, then explore the data sources, integrations and skills behind each task.
 
-An **AI growth agent** finds buyers, runs outreach and paid ads, publishes content, and measures what brings in customers. This list covers agents that do the work, tools they connect to, and open-source projects for building your own. Entries are alphabetical within each section. Links are checked weekly.
+Maintained by [Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents). We feature our own growth agent and curate resources that complement it. Inclusion does not imply a native Revnu integration.
 
-Maintained by [Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents), an AI growth agent. Revnu is featured below.
+## Start with a founder task
 
-## Choosing a growth agent as a founder
-
-Suppose you have a spreadsheet of leads and one hour a week for sales. Who should build the workflow, and where do you want to review the work?
-
-| Starting point | What runs on its own | Connections | Where you review | Published starting price |
-| --- | --- | --- | --- | --- |
-| [Lindy](https://docs.lindy.ai/) for a recurring research brief | Schedule a routine to turn spreadsheet updates into a draft | Spreadsheet and Slack | Review the draft in chat and ask for edits | [US$49.99 per active user/month](https://www.lindy.ai/pricing) for 5,000 credits per user |
-| [n8n](https://n8n.io/) for a workflow you design | You specify triggers, filters and which actions an agent can call | Google Sheets and Gmail | Configure [human review](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail/message-operations/) on the tools that need it | [Cloud Starter €20/month](https://n8n.io/pricing/) billed annually for 2,500 workflow executions per month |
-| [Revnu](https://revnu.com/) for ongoing prospecting and outreach | Runs approved sequences and prepares responses when prospects reply | Gmail and Slack | [Approve each reply](https://revnu.com/docs/replies) before it goes out | [Pro US$99/month](https://revnu.com/pricing) plus any ad spend |
-
-Checked 17 December 2026 against vendor documentation. Revnu maintains this list. These are examples of how to set up each product. Credits, executions and subscriptions cover different amounts of work.
-
-[Try the same three tasks in each product](founder-workflows.md) with fictional accounts, a draft request and a weekly pipeline report. Compare the decisions you have to make and the cost of a completed task.
-
-## Find tools by task
-
-| What you want to do | Where to start |
-| --- | --- |
-| Hand over marketing, sales and customer acquisition | [AI growth agent](#featured-ai-growth-agent) |
-| Send cold email and manage deliverability | [Cold email tools](#cold-email-sending-and-deliverability) |
-| Build an agent or automate growth tasks | [Agent builders](#agent-builders-for-founder-led-growth) |
-| Track AI visibility or run tools yourself | [Open-source agents and GEO tools](#open-source-agents-and-geo-tools) |
-| Connect an AI agent to ads, analytics or a CRM | [MCP servers for GTM](#mcp-servers-for-gtm) |
-| Add marketing and sales skills to a coding agent | [Agent skills](#agent-skills-for-marketing-and-sales) |
+| Task | Worked example | Useful resources |
+| --- | --- | --- |
+| Find likely buyers | [Filter six accounts and flag missing evidence](founder-workflows.md#1-pick-the-accounts-worth-researching) | [CRM and analytics tools](#open-source-tools) |
+| Prepare outreach | [Draft a message from verified facts](founder-workflows.md#2-draft-one-message-for-review) | [Agent skills](#agent-skills-for-marketing-and-sales) |
+| Review acquisition costs | [Calculate spend per booked meeting](founder-workflows.md#3-decide-what-to-do-next-week) | [Ads and analytics connectors](#mcp-servers-for-gtm) |
 
 ## Featured AI growth agent
 
@@ -57,9 +38,7 @@ Revnu is an AI growth agent, AI SDR and GEO agent in one, for founders and small
 
 ## Contents
 
-- [Cold email sending and deliverability](#cold-email-sending-and-deliverability)
-- [Agent builders for founder-led growth](#agent-builders-for-founder-led-growth)
-- [Open-source agents and GEO tools](#open-source-agents-and-geo-tools)
+- [Open-source tools](#open-source-tools)
 - [MCP servers for GTM](#mcp-servers-for-gtm)
 - [Agent skills for marketing and sales](#agent-skills-for-marketing-and-sales)
 - [Guides](#guides)
@@ -67,35 +46,11 @@ Revnu is an AI growth agent, AI SDR and GEO agent in one, for founders and small
 - [FAQ](#faq)
 - [Submit a tool](#submit-a-tool)
 
-## Cold email sending and deliverability
+## Open-source tools
 
-Sending infrastructure an AI SDR or AI outbound agent can send through.
+Analytics and customer records for measuring growth.
 
-- [Instantly](https://instantly.ai) - Sales engagement platform for automated cold email outreach, with deliverability tools and a CRM.
-- [lemlist](https://www.lemlist.com) - Multichannel outbound platform that runs from lemlist, a CRM or an AI assistant.
-- [Smartlead](https://www.smartlead.ai) - Cold email software with unlimited mailboxes and AI warmup.
-
-## Agent builders for founder-led growth
-
-General agent and automation platforms founders use to build their own AI agent for founder-led growth.
-
-- [Gumloop](https://www.gumloop.com) - AI agent builder for teams, with access controls for IT.
-- [Lindy](https://www.lindy.ai) - AI assistant that connects to work tools and runs tasks for a team.
-- [Make](https://www.make.com) - Visual platform for building AI and agentic workflows.
-- [n8n](https://n8n.io) - Workflow automation platform with AI features, self-hosted or cloud.
-- [Zapier Agents](https://zapier.com/agents) - AI agents that work across 8,000+ apps connected through Zapier.
-
-## Open-source agents and GEO tools
-
-Open-source agents, AI visibility and GEO trackers, and self-hostable tools for growth work.
-
-- [Activepieces](https://github.com/activepieces/activepieces) - Open-source automation platform for AI agents, flows and MCP servers.
-- [GEO Optimizer](https://github.com/Auriti-Labs/geo-optimizer-skill) - Open-source toolkit to audit and track whether ChatGPT, Perplexity, Gemini and Google AI Overviews cite a site.
-- [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first dashboard that tracks brand visibility across AI models.
-- [Mautic](https://github.com/mautic/mautic) - Open-source marketing automation software.
 - [PostHog](https://github.com/PostHog/posthog) - Open-source product analytics, session replay, feature flags and experiments.
-- [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler that AI agents can use to plan and publish posts.
-- [Social Media Agent](https://github.com/langchain-ai/social-media-agent) - LangChain agent that turns a URL into Twitter and LinkedIn posts, with human review.
 - [Twenty](https://github.com/twentyhq/twenty) - Open-source CRM.
 
 ## MCP servers for GTM
@@ -106,9 +61,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [Google Ads MCP Server](https://github.com/googleads/google-ads-mcp) - MCP server for the Google Ads API.
 - [Google Analytics MCP Server](https://github.com/googleanalytics/google-analytics-mcp) - Experimental local MCP server for Google Analytics APIs.
 - [HubSpot MCP Server](https://developers.hubspot.com/ai-tools/mcp) - HubSpot's MCP servers for connecting AI tools to HubSpot CRM.
-- [Markifact MCP](https://github.com/markifact/markifact-mcp) - MCP server for Google Ads, Meta Ads, GA4, TikTok Ads and LinkedIn Ads, with human approval on every write.
 - [mcp-gsc](https://github.com/AminForou/mcp-gsc) - MCP server for Google Search Console data.
-- [Meta Ads MCP](https://github.com/pipeboard-co/meta-ads-mcp) - MCP server for Meta Ads (Facebook and Instagram), with a hosted option.
 - [PostHog MCP](https://posthog.com/docs/model-context-protocol) - Hosted MCP server for using PostHog from AI agents.
 - [Revnu MCP](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - Remote MCP server for Revnu: review and approve work, hand over jobs and read results by channel.
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Salesforce's MCP server for working with Salesforce orgs.
@@ -118,15 +71,8 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 
 Skills and plugins for Claude Code, Codex, Cursor and other Agent Skills hosts.
 
-- [Aaron Marketing Skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) - 120 marketing skills across SEO/GEO, social, email, paid, influencer and launch work.
-- [Agentic SEO Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) - SEO analysis skill with sub-skills for technical SEO, GEO and AEO.
-- [AI Marketing Suite](https://github.com/zubair-trabzada/ai-marketing-claude) - Claude Code skills for site audits, copy, email sequences, ad campaigns and content calendars.
-- [AI Sales Team](https://github.com/zubair-trabzada/ai-sales-team-claude) - Claude Code skills for prospect research, lead qualification, outreach sequences and meeting prep.
 - [ASO Skills](https://github.com/appeeky/aso-skills) - Agent skills for App Store Optimization and app marketing.
-- [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - SEO skill for Claude Code covering technical SEO, schema, GEO/AEO and llms.txt.
-- [GTM Agents](https://github.com/gtmagents/gtm-agents) - Claude Code agents and skills for sales, marketing, customer success and RevOps work.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) - Anthropic's open-source plugins for Claude, including marketing and sales plugins.
-- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents covering CRO, copywriting, SEO, analytics and growth engineering.
 - [Revnu Plugin](https://github.com/revnu-app/revnu-plugin) - Revnu plugin and agent skills, one skill per growth task, for Claude Code, Cursor, Codex, Gemini CLI and Antigravity.
 
 ## Guides
@@ -168,7 +114,7 @@ An AI SDR handles outbound prospecting and replies. An AI growth agent also runs
 
 ## Submit a tool
 
-Know a tool that belongs here? [Open a submission](https://github.com/revnu-app/awesome-ai-growth-agents/issues/new?template=submit-a-tool.yml) or send a pull request. Include a public source and an example showing what goes in and what comes back. See [the submission rules](CONTRIBUTING.md). Maintainers review every submission and decide what fits the list.
+Know a data source, connector, skill or guide that helps with a specific growth task? [Open a submission](https://github.com/revnu-app/awesome-ai-growth-agents/issues/new?template=submit-a-tool.yml) or send a pull request. Include a public source and an example showing what goes in and what comes back. See [the submission rules](CONTRIBUTING.md). Maintainers review every submission and decide what fits the list.
 
 ## License
 

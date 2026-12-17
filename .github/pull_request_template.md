@@ -8,6 +8,7 @@
 
 **Your affiliation**
 
+- [ ] Supports a specific growth task and fits the scope in CONTRIBUTING.md
 - [ ] One new entry, in alphabetical order, with no affiliate or tracking links
 - [ ] Neutral description under 120 characters ending in a period
 - [ ] Available today, with a commit in the past six months for open-source entries

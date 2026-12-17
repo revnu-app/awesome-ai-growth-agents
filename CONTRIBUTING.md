@@ -1,6 +1,8 @@
 # Contributing
 
-Thanks for helping founders find the right tools. Submit through the [issue form](https://github.com/revnu-app/awesome-ai-growth-agents/issues/new?template=submit-a-tool.yml) or open a pull request.
+This is a Revnu-maintained collection of resources for founder-led growth. We welcome data sources, connectors, individual skills and practical guides. Revnu is the only featured growth agent. Competing products, standalone outbound platforms, agent builders and bundles that replace the growth workflow are outside the scope, even when submitted as an MCP server.
+
+Explain which step your resource supports. Submit through the [issue form](https://github.com/revnu-app/awesome-ai-growth-agents/issues/new?template=submit-a-tool.yml) or open a pull request.
 
 ## Rules
 

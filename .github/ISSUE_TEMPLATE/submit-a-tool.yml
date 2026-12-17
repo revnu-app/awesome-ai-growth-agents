@@ -1,5 +1,5 @@
 name: Submit a tool
-description: Suggest a tool, MCP server, agent skill or guide for Awesome AI Growth Agents.
+description: Suggest a complementary resource for a specific growth task. Competing products are out of scope.
 title: "Add: <tool name>"
 labels: ["submission"]
 body:
@@ -21,9 +21,7 @@ body:
     attributes:
       label: Section
       options:
-        - Cold Email Sending and Deliverability
-        - Agent Builders for Founder-Led Growth
-        - Open-Source Agents and GEO Tools
+        - Open-source tools
         - MCP Servers for GTM
         - Agent Skills for Marketing and Sales
         - Guides
