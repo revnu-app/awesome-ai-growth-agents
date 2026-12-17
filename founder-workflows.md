@@ -60,3 +60,7 @@ Social,80,3,0
 ## Try a second pass
 
 Change Bay’s existing customer flag to `yes` and repeat the first request. Only Reef should qualify. If the agent still suggests contacting Bay, check whether it used the updated customer data before trusting the shortlist.
+
+## Try it with your business
+
+[Find potential customers with Revnu](https://revnu.com/tools/find-clients?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents&utm_content=workflows_end). Describe what you sell, who buys it and which companies to exclude. Ask for one source per account so you can check the shortlist before drafting outreach.

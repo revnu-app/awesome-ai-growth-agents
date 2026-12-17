@@ -7,13 +7,19 @@
   <a href="https://github.com/revnu-app/awesome-ai-growth-agents/stargazers"><img src="https://img.shields.io/github/stars/revnu-app/awesome-ai-growth-agents?style=social" alt="Stars"></a>
 </p>
 
+<h3 align="center">
+  <a href="https://revnu.com/tools/find-clients?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-ai-growth-agents&amp;utm_content=readme_top">Find your next 50 potential customers with Revnu</a>
+</h3>
+
 <p align="center">
-  <img src="assets/social-preview.png" width="960" alt="Awesome AI Growth Agents. A list by Revnu covering marketing, sales, SEO, GEO, MCP servers and agent skills.">
+  Get a list of companies, who to contact at each one and a reason to reach out now.
 </p>
 
-A founder’s field guide to AI growth agents. [Try three growth tasks](founder-workflows.md) using fictional data, then explore the data sources, integrations and skills behind each task.
+<p align="center">
+  <a href="https://revnu.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=awesome-ai-growth-agents&amp;utm_content=readme_banner"><img src="assets/social-preview.png" width="960" alt="Revnu, the AI growth agent for founders. Explore Revnu."></a>
+</p>
 
-Maintained by [Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents). We feature our own growth agent and curate resources that complement it. Inclusion does not imply a native Revnu integration.
+We build [Revnu](#featured-ai-growth-agent) and maintain this field guide. Start with [three worked examples](founder-workflows.md), then explore the data sources, connectors and skills behind each task. We select resources that complement Revnu. Some require separate accounts or setup.
 
 ## Start with a founder task
 
@@ -25,11 +31,7 @@ Maintained by [Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&u
 
 ## Featured AI growth agent
 
-<a href="https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents"><img src="https://raw.githubusercontent.com/revnu-app/revnu-plugin/main/assets/icon.png" width="72" alt="Revnu logo"></a>
-
-### [Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents): GTM on autopilot. Revnu runs your pipeline, ads and GEO.
-
-Revnu is an AI growth agent, AI SDR and GEO agent in one, for founders and small teams who have a product and want customers. It finds buyers worth pursuing and runs approved email and LinkedIn outreach in the founder's voice. Prospect replies always wait for the founder's approval. It prepares paid campaigns on Google, Meta, LinkedIn, Reddit, X, Microsoft and TikTok; launches, new spending commitments and budget changes require approval. It writes the pages that get a business found on Google and in ChatGPT answers, and reports what moved every morning on Slack or iMessage. Approval settings determine which work runs automatically. Prospect replies, new spending commitments and budget changes always require approval. Social posts are drafts the founder publishes.
+[Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents&utm_content=featured) finds buyers, runs approved email and LinkedIn outreach, prepares ad campaigns and writes pages for Google and AI search. You get a morning report in Slack or iMessage. You approve prospect replies, campaign launches and budget changes.
 
 - **Remote MCP server:** `https://revnu.com/api/mcp` (Streamable HTTP, OAuth) for Claude, ChatGPT, Cursor, VS Code and Claude Code. In Claude Code: `claude mcp add --transport http revnu https://revnu.com/api/mcp`. [Setup for each app](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents).
 - **Plugin and agent skills:** [revnu-app/revnu-plugin](https://github.com/revnu-app/revnu-plugin) for Claude Code, Cursor, OpenAI Codex, Gemini CLI and Google Antigravity, or `npx skills add revnu-app/revnu-plugin` in any Agent Skills host.
