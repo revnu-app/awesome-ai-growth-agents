@@ -66,6 +66,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [Google Analytics MCP Server](https://github.com/googleanalytics/google-analytics-mcp) - Experimental local MCP server for Google Analytics APIs.
 - [HubSpot MCP Server](https://developers.hubspot.com/ai-tools/mcp) - HubSpot's MCP servers for connecting AI tools to HubSpot CRM.
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Hosted OAuth MCP server for comparing ad spend and conversions across connected marketing sources.
+- [MailVeri MCP](https://github.com/mailveri/mailveri-mcp) - Open-source MCP server that lets AI agents verify emails and bulk lists before outbound sends.
 - [mcp-gsc](https://github.com/AminForou/mcp-gsc) - MCP server for Google Search Console data.
 - [PostHog MCP](https://posthog.com/docs/model-context-protocol) - Hosted MCP server for using PostHog from AI agents.
 - [Revnu MCP](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - Remote MCP server for Revnu: review and approve work, hand over jobs and read results by channel.
