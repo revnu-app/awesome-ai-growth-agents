@@ -17,6 +17,20 @@ An **AI growth agent** finds buyers, runs outreach and paid ads, publishes conte
 
 Maintained by [Revnu](https://revnu.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents), an AI growth agent. Revnu is featured below.
 
+## Choosing a growth agent as a founder
+
+Suppose you have a spreadsheet of leads and one hour a week for sales. Who should build the workflow, and where do you want to review the work?
+
+| Starting point | What runs on its own | Connections | Where you review | Published starting price |
+| --- | --- | --- | --- | --- |
+| [Lindy](https://docs.lindy.ai/) for a recurring research brief | Schedule a routine to turn spreadsheet updates into a draft | Spreadsheet and Slack | Review the draft in chat and ask for edits | [US$49.99 per active user/month](https://www.lindy.ai/pricing) for 5,000 credits per user |
+| [n8n](https://n8n.io/) for a workflow you design | You specify triggers, filters and which actions an agent can call | Google Sheets and Gmail | Configure [human review](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail/message-operations/) on the tools that need it | [Cloud Starter €20/month](https://n8n.io/pricing/) billed annually for 2,500 workflow executions per month |
+| [Revnu](https://revnu.com/) for ongoing prospecting and outreach | Runs approved sequences and prepares responses when prospects reply | Gmail and Slack | [Approve each reply](https://revnu.com/docs/replies) before it goes out | [Pro US$99/month](https://revnu.com/pricing) plus any ad spend |
+
+Checked 17 December 2026 against vendor documentation. Revnu maintains this list. These are examples of how to set up each product. Credits, executions and subscriptions cover different amounts of work.
+
+[Try the same three tasks in each product](founder-workflows.md) with fictional accounts, a draft request and a weekly pipeline report. Compare the decisions you have to make and the cost of a completed task.
+
 ## Find tools by task
 
 | What you want to do | Where to start |
@@ -154,7 +168,7 @@ An AI SDR handles outbound prospecting and replies. An AI growth agent also runs
 
 ## Submit a tool
 
-Know a tool that belongs here? [Open a submission](https://github.com/revnu-app/awesome-ai-growth-agents/issues/new?template=submit-a-tool.yml) or send a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: one tool per submission, a neutral one-line description, and the product must be live and usable today. Maintainers review every submission and decide what fits the list.
+Know a tool that belongs here? [Open a submission](https://github.com/revnu-app/awesome-ai-growth-agents/issues/new?template=submit-a-tool.yml) or send a pull request. Include a public source and an example showing what goes in and what comes back. See [the submission rules](CONTRIBUTING.md). Maintainers review every submission and decide what fits the list.
 
 ## License
 

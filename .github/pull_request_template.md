@@ -1,7 +1,14 @@
-**Tool:** 
-**Section:** 
+<!-- For a listing, fill in the fields below. For maintenance, replace this template with a summary and verification. -->
 
-- [ ] One tool per pull request
-- [ ] Added in alphabetical order within the section
-- [ ] Neutral one-line description, under 120 characters, ending in a period
-- [ ] The tool is live and usable today
+**Tool or guide and section**
+
+**Public evidence** (link directly to a walkthrough, documentation or repository example)
+
+**Founder task** (sample input, observable output and required accounts, costs or permissions; for guides, the decision it supports)
+
+**Your affiliation**
+
+- [ ] One new entry, in alphabetical order, with no affiliate or tracking links
+- [ ] Neutral description under 120 characters ending in a period
+- [ ] Available today, with a commit in the past six months for open-source entries
+- [ ] No secrets or customer data in the example
