@@ -61,6 +61,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 
 - [Attio MCP](https://docs.attio.com/mcp/overview) - Attio's hosted MCP server for working with CRM records from AI tools.
 - [Company Social MCP](https://github.com/GeminiGeorge22/company-social-mcp) - Open-source MCP server that finds a company's LinkedIn, X, YouTube, Instagram and Facebook links.
+- [CorpusIQ](https://www.corpusiq.io/mcp) - Hosted MCP server that connects AI assistants to accounting, CRM, ads and analytics data.
 - [Google Ads MCP Server](https://github.com/googleads/google-ads-mcp) - MCP server for the Google Ads API.
 - [Google Ads Transparency MCP](https://github.com/GeminiGeorge22/google-ads-transparency-mcp) - Open-source MCP server for competitor Google ads from the Ads Transparency Center, with shown dates.
 - [Google Analytics MCP Server](https://github.com/googleanalytics/google-analytics-mcp) - Experimental local MCP server for Google Analytics APIs.
