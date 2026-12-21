@@ -74,6 +74,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [RestoSignals](https://restosignals.com/restoapi/) - Finds upcoming US restaurant openings from public filings, with owner contact details limited to subscribers.
 - [Revnu MCP](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - Remote MCP server for Revnu: review and approve work, hand over jobs and read results by channel.
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Salesforce's MCP server for working with Salesforce orgs.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Audits public pages without a login and connects to Search Console and GA4 with Google authorization.
 - [Stripe MCP](https://docs.stripe.com/mcp) - Stripe's MCP server for using the Stripe API from AI clients.
 
 ## Agent skills for marketing and sales
