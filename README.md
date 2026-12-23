@@ -71,6 +71,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [MailVeri MCP](https://github.com/mailveri/mailveri-mcp) - Open-source MCP server that lets AI agents verify emails and bulk lists before outbound sends.
 - [mcp-gsc](https://github.com/AminForou/mcp-gsc) - MCP server for Google Search Console data.
 - [PostHog MCP](https://posthog.com/docs/model-context-protocol) - Hosted MCP server for using PostHog from AI agents.
+- [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/) - Hosted read-only MCP server for recent Reddit posts, trending threads and subreddit activity.
 - [RestoSignals](https://restosignals.com/restoapi/) - Finds upcoming US restaurant openings from public filings, with owner contact details limited to subscribers.
 - [Revnu MCP](https://revnu.com/mcp?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-growth-agents) - Remote MCP server for Revnu: review and approve work, hand over jobs and read results by channel.
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Salesforce's MCP server for working with Salesforce orgs.
