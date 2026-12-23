@@ -68,6 +68,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [HubSpot MCP Server](https://developers.hubspot.com/ai-tools/mcp) - HubSpot's MCP servers for connecting AI tools to HubSpot CRM.
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Hosted OAuth MCP server for comparing ad spend and conversions across connected marketing sources.
 - [Karma.Domains MCP](https://karma.domains/en/expired-domains-mcp/) - Searches expired and auction domains by history and SEO metrics using a Pro or higher API key.
+- [MartLLM MCP](https://martllm.com/docs/mcp) - Hosted MCP server that turns a product page into structured JSON, then packshots and ad video.
 - [MailVeri MCP](https://github.com/mailveri/mailveri-mcp) - Open-source MCP server that lets AI agents verify emails and bulk lists before outbound sends.
 - [mcp-gsc](https://github.com/AminForou/mcp-gsc) - MCP server for Google Search Console data.
 - [PostHog MCP](https://posthog.com/docs/model-context-protocol) - Hosted MCP server for using PostHog from AI agents.
