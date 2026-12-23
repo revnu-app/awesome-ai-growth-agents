@@ -60,6 +60,7 @@ Analytics and customer records for measuring growth.
 Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, analytics and payments.
 
 - [Attio MCP](https://docs.attio.com/mcp/overview) - Attio's hosted MCP server for working with CRM records from AI tools.
+- [Autotouch AI MCP](https://www.autotouch.ai/docs/api/connect-chatgpt-claude) - Autotouch AI's official hosted Streamable HTTP MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth) connecting AI agents to Research Tables, 5-provider verified email/mobile enrichment, CRM sync (Attio/HubSpot), and multichannel outbound sequences.
 - [Company Social MCP](https://github.com/GeminiGeorge22/company-social-mcp) - Open-source MCP server that finds a company's LinkedIn, X, YouTube, Instagram and Facebook links.
 - [Geonode MCP](https://geonode.com/integrations/mcp) - Extracts text from a public page without a key and supports web search and crawling with an API key.
 - [Google Ads MCP Server](https://github.com/googleads/google-ads-mcp) - MCP server for the Google Ads API.
