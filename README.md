@@ -81,6 +81,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 
 Skills and plugins for Claude Code, Codex, Cursor and other Agent Skills hosts.
 
+- [Affiliate Program Skills](https://github.com/founden-bot/affiliate-program-skills) - Two agent skills that set affiliate program terms and find publishers who could promote a product.
 - [ASO Skills](https://github.com/appeeky/aso-skills) - Agent skills for App Store Optimization and app marketing.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) - Anthropic's open-source plugins for Claude, including marketing and sales plugins.
 - [Revnu Plugin](https://github.com/revnu-app/revnu-plugin) - Revnu plugin and agent skills, one skill per growth task, for Claude Code, Cursor, Codex, Gemini CLI and Antigravity.
