@@ -102,6 +102,15 @@ Definitions and background on AI growth agents, GEO and AEO.
 
 ## Related lists
 
+Our other field guides cover four decisions founders make before choosing a tool.
+
+- [B2B buying signals](https://github.com/revnu-app/awesome-b2b-buying-signals) pairs public events with reasons a company might be a poor fit.
+- [First 100 customers](https://github.com/revnu-app/awesome-first-100-customers) turns founder stories into small experiments and a weekly sales log.
+- [Startup distribution](https://github.com/revnu-app/awesome-startup-distribution) compares launch channels by audience, submission requirements and what to measure.
+- [Free backlinks](https://github.com/revnu-app/awesome-free-backlinks) shows how link attributes can differ between placements on the same site.
+
+### Community directories
+
 - [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) - AI autonomous agents.
 - [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) - Claude Skills, resources and tools.
 - [awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) - GEO guides, tools and research.
