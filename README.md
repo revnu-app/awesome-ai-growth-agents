@@ -77,6 +77,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) - Salesforce's MCP server for working with Salesforce orgs.
 - [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - Audits public pages without a login and connects to Search Console and GA4 with Google authorization.
 - [Stripe MCP](https://docs.stripe.com/mcp) - Stripe's MCP server for using the Stripe API from AI clients.
+- [whichprogram](https://www.whichprogram.com/mcp/help) - Compares affiliate commissions and cookie windows by market without an account or API key.
 
 ## Agent skills for marketing and sales
 
