@@ -65,6 +65,7 @@ Model Context Protocol servers that connect an AI agent to CRMs, ads platforms, 
 - [Google Ads MCP Server](https://github.com/googleads/google-ads-mcp) - MCP server for the Google Ads API.
 - [Google Ads Transparency MCP](https://github.com/GeminiGeorge22/google-ads-transparency-mcp) - Open-source MCP server for competitor Google ads from the Ads Transparency Center, with shown dates.
 - [Google Analytics MCP Server](https://github.com/googleanalytics/google-analytics-mcp) - Experimental local MCP server for Google Analytics APIs.
+- [GSC PAP](https://gscpap.com/) - Hosted OAuth MCP server for reading your own Search Console, GA4 and Bing Webmaster Tools data.
 - [HubSpot MCP Server](https://developers.hubspot.com/ai-tools/mcp) - HubSpot's MCP servers for connecting AI tools to HubSpot CRM.
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Hosted OAuth MCP server for comparing ad spend and conversions across connected marketing sources.
 - [Karma.Domains MCP](https://karma.domains/en/expired-domains-mcp/) - Searches expired and auction domains by history and SEO metrics using a Pro or higher API key.
